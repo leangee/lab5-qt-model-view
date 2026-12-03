@@ -1,6 +1,7 @@
 #ifndef PURCHASE_DELEGATE_H
 #define PURCHASE_DELEGATE_H
 #include <QStyledItemDelegate>
+class QPainter;
 class PurchaseDelegate : public QStyledItemDelegate {
     Q_OBJECT
 public:
